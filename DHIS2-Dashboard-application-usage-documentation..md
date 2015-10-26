@@ -1,0 +1,1 @@
+This documentation will describe basic functionality of dashboard application.
