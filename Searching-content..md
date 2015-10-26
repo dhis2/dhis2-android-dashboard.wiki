@@ -1,0 +1,1 @@
+The search dialog enables user to search through resources available on the server side, select and then add elements to current dashboard. You can also narrow down the search "area" by clicking filter button and selecting resource through which you want to search.
