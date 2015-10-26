@@ -2,6 +2,10 @@ Navigation in dashboard application should be very familiar to most of android u
 
 Menu contains four main items:  
 * [Dashboard](internal-ref)  
-* Interpretations  
-* Account   
-* Settings  
+* [Interpretations]()
+* [Account]()  
+* [Settings]()    
+
+_You can also jump to Account by clicking user profile icon._
+
+![](http://i.imgur.com/svHOQl2.png?1)
